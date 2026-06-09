@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.so
+
+# Virtual environments
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Large data files
+*.parquet
+
+# Environment / secrets
+.env
++.env.local
+secrets.json
+
+# OS
+Thumbs.db
+.DS_Store

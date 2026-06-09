@@ -1,0 +1,2 @@
+model,n_folds,n_configs,frozen_top_n,frozen_decay,cv_map_mean,cv_map_std,cv_mrr_mean,cv_mrr_std,cv_rbp_mean,cv_rbp_std,cv_p10_mean,cv_p10_std,cv_hr10_mean,cv_hr10_std,global_best_map,n_unique_configs_selected
+coauthorship_1hop,17,11,150,0.5,0.2951247936288101,0.12686761146127135,0.8578431372549019,0.26965240273480523,0.55177466627621,0.13694390131324827,0.4764705882352941,0.10914103126634982,1.0,0.0,0.3026891270718348,2

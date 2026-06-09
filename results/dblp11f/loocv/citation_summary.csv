@@ -1,0 +1,2 @@
+model,n_folds,n_configs,frozen_top_n_docs,frozen_decay_factor,cv_map_mean,cv_map_std,cv_mrr_mean,cv_mrr_std,cv_rbp_mean,cv_rbp_std,cv_p10_mean,cv_p10_std,cv_hr10_mean,cv_hr10_std,global_best_config
+citation,17,111,150,0.5,0.3146395810402588,0.16837894737282955,0.8975044563279857,0.28964417884293925,0.5708054892854334,0.1964426434438972,0.5,0.18027756377319945,0.9411764705882353,0.242535625036333,"β=1.0, r=0.3"

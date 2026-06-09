@@ -1,0 +1,2 @@
+model,n_folds,n_configs,cv_map_mean,cv_map_std,cv_mrr_mean,cv_mrr_std,cv_rbp_mean,cv_rbp_std,cv_p10_mean,cv_p10_std,cv_hr10_mean,cv_hr10_std,global_best_config,global_best_map,chosen_config,chosen_config_map
+baseline,17,30,0.2738874628984827,0.14590115232783415,0.8186274509803922,0.30080230408657255,0.5049602130588661,0.14261831951273185,0.42352941176470593,0.09701425001453319,1.0,0.0,"N=150, decay=0.3",0.2804799052373437,"N=150, decay=0.5",0.2792834655280022
